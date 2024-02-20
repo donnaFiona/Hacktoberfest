@@ -13,4 +13,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   blendMode: 0
   texture: {fileID: 2800000, guid: 142d8848d98ecd940a652d3dc19c4d03, type: 3}
-  maxInstances: 10
+  maxInstances: 3
