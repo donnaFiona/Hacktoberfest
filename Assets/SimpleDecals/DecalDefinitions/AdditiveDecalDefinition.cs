@@ -1,16 +1,13 @@
-﻿using UnityEngine;
-using kTools.ShaderUtil;
-
-namespace kTools.Decals
+﻿namespace kTools.Decals
 {
+    [DecalDefinition("Unlit/Additive")]
     public class AdditiveDecalDefinition : DecalDefinition
     {
         public override void DefineDecal(out DecalDefinitionContext context)
         {
             context = new DecalDefinitionContext()
             {
-                name = "Additive",
-                shader = "Hidden/SimpleDecals/Additive",
+                shader = "Hidden/kDecals/Unlit/Additive",
             };
 
             context.AddShaderProperty(new TextureDecalProperty(
