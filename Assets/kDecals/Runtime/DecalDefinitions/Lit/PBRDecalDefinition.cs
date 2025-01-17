@@ -40,7 +40,7 @@ namespace kTools.Decals
             context.AddDecalProperty(new KeywordDecalProperty(
                 "Fog",
                 "_FOG",
-                false
+                true
             ));
 
             context.AddDecalProperty(new TextureDecalProperty(
